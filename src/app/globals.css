@@ -1,26 +1,52 @@
 @import "tailwindcss";
+@import "katex/dist/katex.min.css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bergblau: #1B3A5C;
+  --gletschertuerkis: #4ECDC4;
+  --sandstein: #D4A574;
+  --felsengrau: #6B7B8D;
+  --goldocker: #C4963C;
+  --alpenrot: #B8475E;
+  --pergament: #F5F0E8;
+  --anthrazit: #2C3E50;
+  --nebel: #E8E4DF;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-bergblau: var(--bergblau);
+  --color-gletschertuerkis: var(--gletschertuerkis);
+  --color-sandstein: var(--sandstein);
+  --color-felsengrau: var(--felsengrau);
+  --color-goldocker: var(--goldocker);
+  --color-alpenrot: var(--alpenrot);
+  --color-pergament: var(--pergament);
+  --color-anthrazit: var(--anthrazit);
+  --color-nebel: var(--nebel);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--pergament);
+  color: var(--anthrazit);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--nebel);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--felsengrau);
+  border-radius: 3px;
+}
+
+/* KaTeX overrides for better integration */
+.katex {
+  font-size: 1.1em;
+}
+.katex-display {
+  margin: 1em 0;
 }
